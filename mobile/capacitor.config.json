@@ -1,0 +1,9 @@
+{
+  "appId": "fr.astro.gray",
+  "appName": "Gray",
+  "webDir": "www",
+  "android": { "backgroundColor": "#F7F5F0" },
+  "plugins": {
+    "LocalNotifications": { "smallIcon": "ic_stat_gray", "iconColor": "#1B6341" }
+  }
+}
