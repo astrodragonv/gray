@@ -2,8 +2,11 @@
 
 **Learn the darija of Constantine, Algeria, and Italian and American English, with spaced repetition.**
 
+**[Try Gray in your browser](https://astrodragonv.github.io/gray/)**
+
 Gray is a small web app that schedules each word so that it comes back just before you forget it. It runs entirely in the
-browser, works offline, and has no account, no ads and no tracking. An Android project wraps the same app.
+browser, can be used offline from a local copy, and has no account, no ads and no tracking. An Android project wraps the
+same app.
 
 The interface is in French, because Gray was made for French speakers.
 
@@ -52,7 +55,7 @@ Darija has no audio in this repository. You can add your own recordings from the
 You need Python 3.9 or later, and nothing else.
 
 ```
-git clone <repository address>
+git clone https://github.com/astrodragonv/gray.git
 cd gray
 python build.py
 python -m http.server 8000 --directory dist
